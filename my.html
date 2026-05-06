@@ -1,0 +1,96 @@
+<!doctype html>
+<!--
+  Dieser Doctype aktiviert den Standardmodus moderner Browser.
+  Dadurch wird die Seite als HTML5-Dokument interpretiert.
+-->
+<html lang="de">
+  <head>
+    <!-- Zeichencodierung: Umlaute und Sonderzeichen werden korrekt dargestellt. -->
+    <meta charset="UTF-8" />
+
+    <!--
+      Responsive Viewport-Einstellung:
+      Sorgt dafür, dass Bootstrap auf mobilen Geräten korrekt skaliert.
+      Ohne diesen Meta-Tag würden viele Layouts auf Smartphones zu klein erscheinen.
+    -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Titel der Seite, der im Browser-Tab angezeigt wird. -->
+    <title>Bootstrap Komponenten Demo</title>
+
+    <!--
+      Einbindung des Bootstrap-CSS per CDN.
+      Damit stehen uns sofort alle Bootstrap-Klassen zur Verfügung,
+      zum Beispiel für Container, Grid, Farben, Abstände und Komponenten.
+    -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body class="bg-light">
+    <!--
+      Die Klasse bg-light ist eine Bootstrap-Utility-Klasse.
+      Sie gibt dem gesamten Seitenhintergrund ein helles Grau.
+      So hebt sich der Inhalt leicht vom Browserhintergrund ab.
+    -->
+
+    <!--
+      Dieses Beispiel demonstriert verschiedene responsive Container-Typen in Bootstrap.
+      Container sind zentrale Layout-Bausteine:
+      - Sie geben Inhalten eine maximale Breite.
+      - Je nach Variante greifen diese Breiten ab unterschiedlichen Breakpoints.
+      - Unterhalb des jeweiligen Breakpoints sind sie 100% breit.
+    -->
+
+    <!--
+      container-sm:
+      Bleibt bis zum Small-Breakpoint vollbreit.
+      Ab dem Small-Breakpoint bekommt der Container eine feste Maximalbreite.
+    -->
+    <div class="container-sm">100% wide until small breakpoint</div>
+
+    <!--
+      container-md:
+      Bleibt bis zum Medium-Breakpoint vollbreit.
+      Erst ab mittleren Bildschirmbreiten wird die Breite begrenzt.
+    -->
+    <div class="container-md">100% wide until medium breakpoint</div>
+
+    <!--
+      container-lg:
+      Diese Variante wartet bis zum Large-Breakpoint,
+      bevor eine feste Maximalbreite verwendet wird.
+    -->
+    <div class="container-lg">100% wide until large breakpoint</div>
+
+    <!--
+      container-xl:
+      Praktisch für Layouts, die auf kleineren und mittleren Geräten
+      möglichst lange die volle Breite ausnutzen sollen.
+    -->
+    <div class="container-xl">100% wide until extra large breakpoint</div>
+
+    <!--
+      container-xxl:
+      Diese Container-Variante bleibt am längsten flexibel.
+      Erst auf sehr großen Bildschirmen wird die maximale Breite begrenzt.
+    -->
+    <div class="container-xxl">100% wide until extra extra large breakpoint</div>
+
+    <!--
+      Einbindung des Bootstrap-JavaScript-Bundles.
+      Dieses Bundle enthält auch Popper und wird für interaktive Komponenten benötigt,
+      zum Beispiel Dropdowns, Collapse, Modals oder Tooltips.
+      In diesem kleinen Beispiel ist es noch nicht zwingend notwendig,
+      aber für spätere Erweiterungen direkt vorbereitet.
+    -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
