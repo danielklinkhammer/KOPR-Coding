@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced - Bootstrap Interactive Tutorial</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+    .code-block {
+        background-color: #1e1e2d;
+        color: #ffffff;
+        padding: 15px;
+        border-radius: 5px;
+        overflow-x: auto;
+        white-space: pre-wrap;
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 0.95rem;
+        line-height: 1.5;
+        margin-top: 10px;
+    }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <i class="bi bi-bootstrap"></i> Bootstrap Tutorial
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house"></i> Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="setup.html"><i class="bi bi-gear"></i> Setup</a></li>
+                    <li class="nav-item"><a class="nav-link" href="components.html"><i class="bi bi-box"></i> Components</a></li>
+                    <li class="nav-item"><a class="nav-link" href="layout.html"><i class="bi bi-layout-text-sidebar"></i> Layout</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="advanced.html"><i class="bi bi-lightning"></i> Advanced</a></li>
+                    <li class="nav-item"><a class="nav-link" href="figma.html"><i class="bi bi-vector-pen"></i> Figma</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Advanced Section -->
+    <main class="container mt-5">
+        <section>
+            <h1>Advanced Bootstrap Features</h1>
+            <p>Explore advanced Bootstrap components and features:</p>
+        </section>
+
+        <section>
+            <h2>Advanced CSS Styling with Bootstrap</h2>
+            <p>Bootstrap offers a wide range of CSS classes and utilities to customize the appearance of your components. Understanding how to use these CSS utilities is key to creating a polished, consistent design.</p>
+
+            <article>
+                <h3>1. CSS Styling Basics</h3>
+                <p>Bootstrap provides a series of utility classes for padding, margin, text alignment, colors, and more. Here are some essential CSS utilities:</p>
+                <ul>
+                    <li><strong>Padding:</strong> Use classes like <code>p-0</code> to <code>p-5</code> for padding (e.g., <code>p-3</code> adds padding of 1rem).</li>
+                    <li><strong>Margin:</strong> Use classes like <code>m-0</code> to <code>m-5</code> for margin (e.g., <code>mt-4</code> for margin-top).</li>
+                    <li><strong>Text Alignment:</strong> <code>text-start</code>, <code>text-center</code>, <code>text-end</code>.</li>
+                    <li><strong>Colors:</strong> <code>text-primary</code>, <code>bg-secondary</code>, <code>border-danger</code>.</li>
+                    <li><strong>Font Sizing:</strong> <code>fs-1</code> to <code>fs-6</code> for font sizes.</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>2. Advanced CSS Techniques</h3>
+                <p>Beyond the basic classes, you can use advanced CSS techniques directly within Bootstrap:</p>
+                <ul>
+                    <li><strong>Flexbox:</strong> Use <code>d-flex</code> for flex containers, <code>justify-content-between</code> for spacing.</li>
+                    <li><strong>Grid System:</strong> Use <code>row</code> and <code>col</code> classes for responsive grids.</li>
+                    <li><strong>Media Queries:</strong> Customize designs for different screen sizes with <code>@media</code> queries.</li>
+                    <li><strong>Animations:</strong> Use <code>transition</code> and <code>animation</code> for hover effects.</li>
+                </ul>
+                <div class="bg-dark text-white p-3 rounded mt-3">
+                    <code class="d-block text-white-50">
+&lt;style&gt;
+/* Example Flexbox */
+.flex-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background-color: #e9ecef;
+}
+
+/* Example Grid Layout */
+.grid-layout {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  padding: 1rem;
+}
+
+/* Example Media Query */
+@media (max-width: 768px) {
+  .grid-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Example Animation */
+.button-animated {
+  background-color: #007bff;
+  color: #ffffff;
+  padding: 10px 20px;
+  border: none;
+  transition: background-color 0.3s;
+}
+
+.button-animated:hover {
+  background-color: #0056b3;
+}
+&lt;/style&gt;
+                    </code>
+                </div>
+            </article>
+
+            <article>
+                <h3>3. Visual Structure with Icons and Colors</h3>
+                <p>Enhance your design with Bootstrap Icons and color utilities:</p>
+                <ul>
+                    <li><i class="bi bi-check-circle-fill text-success"></i> Success Messages with <code>text-success</code></li>
+                    <li><i class="bi bi-exclamation-triangle-fill text-warning"></i> Warnings with <code>text-warning</code></li>
+                    <li><i class="bi bi-x-circle-fill text-danger"></i> Errors with <code>text-danger</code></li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>4. Advanced Code Examples</h3>
+                <p>Here are some practical examples of advanced layout techniques:</p>
+
+                <section>
+                    <h4>Flexbox Navigation Bar</h4>
+                    <div class="bg-dark text-white p-3 rounded mt-3">
+                        <code class="d-block text-white-50">
+&lt;!-- Flexbox Navigation HTML --&gt;
+&lt;div class="flex-container"&gt;
+  &lt;a href="#" class="btn btn-primary"&gt;Home&lt;/a&gt;
+  &lt;a href="#" class="btn btn-primary"&gt;About&lt;/a&gt;
+  &lt;a href="#" class="btn btn-primary"&gt;Contact&lt;/a&gt;
+&lt;/div&gt;
+
+&lt;!-- Flexbox CSS --&gt;
+&lt;style&gt;
+.flex-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background-color: #e9ecef;
+}
+&lt;/style&gt;
+                        </code>
+                    </div>
+                </section>
+
+                <section>
+                    <h4>Responsive Grid Layout</h4>
+                    <div class="bg-dark text-white p-3 rounded mt-3">
+                        <code class="d-block text-white-50">
+&lt;!-- Grid Layout HTML --&gt;
+&lt;div class="grid-layout"&gt;
+  &lt;div class="bg-primary text-white p-3"&gt;Grid Item 1&lt;/div&gt;
+  &lt;div class="bg-secondary text-white p-3"&gt;Grid Item 2&lt;/div&gt;
+  &lt;div class="bg-success text-white p-3"&gt;Grid Item 3&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;!-- Grid CSS --&gt;
+&lt;style&gt;
+.grid-layout {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  padding: 1rem;
+}
+&lt;/style&gt;
+                        </code>
+                    </div>
+                </section>
+
+                <section>
+                    <h4>Animated Button</h4>
+                    <div class="bg-dark text-white p-3 rounded mt-3">
+                        <code class="d-block text-white-50">
+&lt;!-- Animated Button HTML --&gt;
+&lt;button class="button-animated"&gt;Hover Me&lt;/button&gt;
+
+&lt;!-- Button Animation CSS --&gt;
+&lt;style&gt;
+.button-animated {
+  background-color: #007bff;
+  color: #ffffff;
+  padding: 10px 20px;
+  border: none;
+  transition: background-color 0.3s;
+}
+
+.button-animated:hover {
+  background-color: #0056b3;
+}
+&lt;/style&gt;
+                        </code>
+                    </div>
+                </section>
+            </article>
+
+            <article>
+                <h3>5. Custom CSS Styles</h3>
+                <p>In addition to Bootstrap’s built-in classes, you can also add custom CSS for more control:</p>
+                <div class="bg-dark text-white p-3 rounded mt-3">
+                    <code class="d-block text-white-50">
+&lt;style&gt;
+.custom-modal {
+  padding: 20px;
+  background-color: #f0f0f0;
+  border-radius: 8px;
+}
+.custom-button {
+  background-color: #007bff;
+  color: #ffffff;
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: none;
+}
+.custom-button:hover {
+  background-color: #0056b3;
+}
+&lt;/style&gt;
+                    </code>
+                </div>
+            </article>
+
+            <article>
+                <h3>6. Where CSS Files are Located</h3>
+                <p>Bootstrap’s default CSS is loaded from a CDN in the <code>&lt;head&gt;</code> section of this document:</p>
+                <div class="bg-light p-3 rounded border">
+                    <div class="bg-dark text-white p-3 rounded mt-3">
+                        <code class="d-block text-white-50">
+&lt;!-- Bootstrap CSS CDN --&gt;
+&lt;link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet"&gt;
+                        </code>
+                    </div>
+                </div>
+                <p class="mt-3">To add custom CSS, you have two options:</p>
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item"><strong>Option 1:</strong> Add a <code>&lt;style&gt;</code> block directly in the <code>&lt;head&gt;</code> or within the <code>&lt;body&gt;</code> section of your HTML document.</li>
+                    <li class="list-group-item"><strong>Option 2:</strong> Create a separate CSS file (e.g., <code>styles.css</code>) and link it using:</li>
+                </ul>
+                <div class="bg-light p-3 rounded border mt-3">
+                    <div class="bg-dark text-white p-3 rounded mt-3">
+                        <code class="d-block text-white-50">
+&lt;!-- Link to external CSS file --&gt;
+&lt;link rel="stylesheet" href="styles.css"&gt;
+                        </code>
+                    </div>
+                </div>
+                <p class="mt-3 text-muted">💡 Pro Tip: In Visual Studio Code, organize your CSS files in a dedicated <code>css</code> folder for better structure.</p>
+            </article>
+
+            <article>
+                <h3>7. Example: Customizing a Modal</h3>
+                <p>Here’s an example of a customized modal using CSS:</p>
+                <div class="modal fade" id="customModal" tabindex="-1" aria-labelledby="customModalLabel" aria-hidden="true">
+                    <div class="modal-dialog">
+                        <div class="modal-content custom-modal">
+                            <div class="modal-header">
+                                <h5 class="modal-title" id="customModalLabel">Custom Styled Modal</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                This is a custom styled modal.
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                                <button type="button" class="btn custom-button">Save changes</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button type="button" class="btn custom-button mt-3" data-bs-toggle="modal" data-bs-target="#customModal">
+                    Launch Custom Modal
+                </button>
+            </article>
+
+        </section>
+
+        <section>
+            <!-- Modals -->
+            <h2>Modals</h2>
+            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                Launch Modal
+            </button>
+            <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="exampleModalLabel">Modal Title</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            This is a Bootstrap modal example.
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                            <button type="button" class="btn btn-primary">Save changes</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <!-- Interactive Challenge -->
+            <h2 class="mt-4">Interactive Challenge</h2>
+            <p>Create a modal that opens when a button is clicked.</p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light text-center py-3 mt-5">
+        &copy; 2025 Bootstrap Interactive Tutorial
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
